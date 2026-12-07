@@ -1,0 +1,25 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+    margin: 30px;
+}
+
+canvas {
+    display: block;
+    background: white;
+    max-width: 100%;
+}
+
+button {
+    padding: 6px 12px;
+    background: #eee;
+    border: 1px solid #999;
+    color: black;
+    cursor: pointer;
+}
+
+p {
+    font-size: 14px;
+}

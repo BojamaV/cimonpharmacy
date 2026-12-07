@@ -1,0 +1,433 @@
+
+/* =====================================
+   GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+    line-height: 1.6;
+    background: #ffffff;
+}
+
+h1, h2, h3 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+img {
+    display: block;
+    width: 100%;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+.header {
+    background: #17365d;
+    color: white;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+}
+
+.mobile-menu-button {
+    display: none;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.hero {
+    background: #e9eef3;
+    padding: 65px 20px;
+}
+
+.hero-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    height: 350px;
+    object-fit: contain;
+}
+
+.eyebrow {
+    color: #52718e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.button {
+    display: inline-block;
+    background: #17365d;
+    color: white;
+    padding: 11px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background: #294e76;
+}
+
+
+/* =====================================
+   SECTIONS
+===================================== */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.section-gray {
+    background: #f3f4f5;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading p {
+    color: #666666;
+}
+
+
+/* =====================================
+   PRODUCT
+===================================== */
+
+.product-layout {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.product-image,
+.product-details {
+    flex: 1;
+}
+
+.product-image img {
+    height: 350px;
+    object-fit: contain;
+}
+
+.product-details ul {
+    padding-left: 25px;
+    margin: 20px 0;
+}
+
+.product-details li {
+    margin-bottom: 8px;
+}
+
+.product-subtitle {
+    color: #526b86;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   BENEFITS
+===================================== */
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.benefit-card {
+    background: white;
+    border: 1px solid #cccccc;
+}
+
+.benefit-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.benefit-content {
+    padding: 18px;
+}
+
+
+/* =====================================
+   COMPARISON
+===================================== */
+
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.comparison-card {
+    border: 1px solid #cccccc;
+    padding: 25px;
+    background: white;
+}
+
+.comparison-label {
+    color: #52718e;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+.comparison-note {
+    max-width: 850px;
+    margin: 25px auto 0;
+    text-align: center;
+    color: #666666;
+}
+
+
+/* =====================================
+   SCIENCE
+===================================== */
+
+.info-layout {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.info-layout > div {
+    flex: 1;
+}
+
+.science-image img {
+    height: 300px;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   SAFETY
+===================================== */
+
+.safety-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.safety-content ul {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.safety-content li {
+    margin-bottom: 10px;
+}
+
+.warning {
+    background: #f2f2f2;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   ABOUT
+===================================== */
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* =====================================
+   CLOSING
+===================================== */
+
+.closing-section {
+    background: #e9eef3;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.closing-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.closing-content h2 {
+    font-size: 32px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: #17365d;
+    color: white;
+    padding: 35px 20px 15px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer h3 {
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    max-width: 1100px;
+    margin: 25px auto 0;
+    padding-top: 15px;
+    border-top: 1px solid #526b86;
+    text-align: center;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .mobile-menu-button {
+        display: block;
+        background: none;
+        border: 1px solid white;
+        color: white;
+        padding: 7px 12px;
+        cursor: pointer;
+    }
+
+    .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding-top: 15px;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .hero-content,
+    .product-layout,
+    .info-layout,
+    .footer-content {
+        flex-direction: column;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .benefit-grid,
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img,
+    .product-image img {
+        height: 260px;
+    }
+
+}
